@@ -9,7 +9,7 @@ Please split your work into small, focused, and self-contained pull requests.
 
 Ensure that the following software is installed on your computer:
 
-- [Node.js][nodejs]: v22 (you can install multiple versions using [nvm][nvm])
+- [Node.js][nodejs]: v22.23.5 (you can install multiple versions using [nvm][nvm])
 - [pnpm][pnpm]: v10
 - [Git][git]
 
