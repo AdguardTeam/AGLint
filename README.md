@@ -896,7 +896,7 @@ The linter is compatible with all modern browsers and Node.js versions. Minimum 
 
 | Name              | Minimum version |
 | ----------------- | :-------------- |
-| Node.js           | ✅ 22.23.5      |
+| Node.js           | ✅ 22.23.5 / 24.22.1 / 26.12.1 |
 | Chrome            | ✅ 88           |
 | Firefox           | ✅ 84           |
 | Edge              | ✅ 88           |
