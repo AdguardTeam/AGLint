@@ -22,8 +22,8 @@ we'll help you to do that.
 
 You'll need to have the following tools installed on your computer:
 
-- [Node.js][nodejs] (version 14 or higher, we recommend the latest LTS version). Node.js comes with npm (Node Package
-  Manager), so you don't need to install it separately.
+- [Node.js][nodejs] (`^22.23.5 || ^24.22.1 || >=26.12.1`, we recommend the latest LTS version). Node.js comes with npm
+  (Node Package Manager), so you don't need to install it separately.
 - [Git][git]
 
 ## <a name="init-project"></a> 1. Initialize the project
@@ -106,7 +106,7 @@ name: AGLint
 
 # Change the Node.js version if you want
 env:
-  NODE_VERSION: 18
+  NODE_VERSION: 22
 
 # AGLint will run on every push and pull request to "main" branch,
 # but only if the changed files contain .txt files
@@ -146,6 +146,7 @@ jobs:
         uses: actions/setup-node@v3
         with:
           node-version: ${{ env.NODE_VERSION }}
+          check-latest: true
           # It is recommended to use cache to speed up the process,
           # especially if your repository receives a lot of pushes
           # and/or pull requests
