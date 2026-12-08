@@ -44,12 +44,13 @@ the legacy Bamboo deployment.
 
 ## CI/CD
 
-| Workflow              | Trigger                               | Purpose                                          |
-| --------------------- | ------------------------------------- | ------------------------------------------------ |
-| `ci.yml`              | PRs and pushes to `master`            | Lint, test, build in Docker; upload `aglint.tgz` |
-| `prepare-release.yml` | Manual (`workflow_dispatch` with tag) | Open a release-bump PR finalizing `CHANGELOG.md` |
-| `publish-release.yml` | Release PR merged or manual re-run    | Tag, build, npm publish, mirror, release, Slack  |
-| `mirror.yml`          | Push to `master`                      | Mirror commits to `AdguardTeam/AGLint`           |
+| Workflow                    | Trigger                            | Purpose                                          |
+| --------------------------- | ---------------------------------- | ------------------------------------------------ |
+| `ci.yml`                    | PRs and pushes to `master`         | Lint, test, build in Docker; upload `aglint.tgz` |
+| `prepare-release.yml`       | Manual (`workflow_dispatch`, tag)  | Open a release-bump PR finalizing `CHANGELOG.md` |
+| `publish-release.yml`       | Release PR merged or manual re-run | Tag, build, npm publish, mirror, release, Slack  |
+| `mirror.yml`                | Push to `master`                   | Mirror commits to `AdguardTeam/AGLint`           |
+| `cleanup-merged-branch.yml` | `pull_request: closed`             | Delete merged PR head branches except keep-list  |
 
 A manual run of Prepare release now shows the requested value in the Actions
 run list, e.g. `Prepare release v3.0.0-beta.0`.
