@@ -3,3 +3,11 @@
 minimumReleaseAge: 10080
 minimumReleaseAgeExclude:
   - '@adguard/*'
+
+# pnpm 11 and 12 fail the install for a dependency with a build script
+# unless that dependency is listed here. Do not leave this map empty and
+# do not allow all dependencies.
+allowBuilds:
+  '@swc/core': true
+  core-js-pure: false
+  esbuild: true
