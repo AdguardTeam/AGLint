@@ -96,7 +96,7 @@ raised to the consumer.
 
 ## Docker Build
 
-The `Dockerfile` uses multi-stage builds based on `adguard/node-ssh:22.23--0`:
+The `Dockerfile` uses multi-stage builds based on `adguard/node-ssh:22.23--1`:
 
 | Stage                    | Purpose           | Key Steps                                                          |
 | ------------------------ | ----------------- | ------------------------------------------------------------------ |
@@ -106,7 +106,8 @@ The `Dockerfile` uses multi-stage builds based on `adguard/node-ssh:22.23--0`:
 | `test-output`            | CI validation     | `pnpm lint && pnpm build && pnpm test`                             |
 | `build` / `build-output` | Artifact creation | `pnpm build && pnpm pack --out aglint.tgz`; outputs `.tgz` at root |
 
-The dependency stage is cached by `package.json` and `pnpm-lock.yaml`.
+The dependency stage is cached by `package.json`, `pnpm-lock.yaml`, and
+`pnpm-workspace.yaml`.
 The build cache (pnpm store) is mounted at `/pnpm-store` with id
 `aglint-pnpm`.
 

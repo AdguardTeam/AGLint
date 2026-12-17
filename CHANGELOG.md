@@ -17,6 +17,8 @@ The format is based on [Keep a Changelog], and this project adheres to [Semantic
   `^22.23.5 || ^24.22.1 || >=26.12.1` so that supported runtimes include
   the fix for CVE-2026-111497 (Brotli out-of-bounds write). Node.js
   versions outside this range are no longer supported.
+- Added an `engines.pnpm` constraint of `>=12.26.0 <13` and upgraded the
+  development toolchain to pnpm 12.26.0.
 
 ### Deprecated
 
